@@ -6,8 +6,9 @@
 [ext_resource path="res://sprites/caminata_izq.png" type="Texture" id=4]
 [ext_resource path="res://Jugador.gd" type="Script" id=5]
 
-[sub_resource type="RectangleShape2D" id=23]
-extents = Vector2( 9, 18 )
+[sub_resource type="CapsuleShape2D" id=23]
+radius = 6.0
+height = 0.0
 
 [sub_resource type="AtlasTexture" id=2]
 flags = 4
@@ -156,14 +157,15 @@ animations = [ {
 script = ExtResource( 5 )
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2( 0, -18 )
+position = Vector2( 0, -9.5 )
 shape = SubResource( 23 )
 one_way_collision_margin = 0.0
 
 [node name="sprites" type="AnimatedSprite" parent="."]
-position = Vector2( -32, -50 )
+position = Vector2( -26, -41 )
+scale = Vector2( 0.8, 0.8 )
 frames = SubResource( 22 )
-animation = "mov_der"
+animation = "mov_abajo"
 centered = false
 
 [node name="RayCast2D" type="RayCast2D" parent="."]
